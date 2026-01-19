@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+header{
+    color: black;
+    background-color: rgb(255, 255, 255);
+}
+nav{
+    display: flex;
+    align-self: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px;
+}
+ul{
+        display: flex;
+    align-self: center;
+    justify-content: space-around;
+    width: 60%;
+}
+.wrapper{
+
+    background-color: rgb(47, 0, 134);
+    display: flex;
+    justify-content: space-around;
+}
+button{
+    width: 146px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0);
+}
+h1{
+font-weight: 400;
+font-size: 72px;
+line-height: 64px;
+letter-spacing: -1px;
+
+}
+.odam{
+    color: white;
+    justify-content: center;
+    width: 540px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.muid{
+    transform: translateY(100px);
+    width: 100%;
+}
+.rasm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.chaqmoq{
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    gap: 50px;
+}
+
+h2{
+    transform: translateY(150px);
+    margin: 180px;
+    font-weight: 400;
+font-size: 72px;
+line-height: 64px;
+letter-spacing: -1px;
+}
+.im{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(72, 5, 136);
+    padding: 50px;
+}
+
+.img{
+    display:flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+.contaner{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 214px;
+    padding: 10px;
+    
+}
+.pp{
+    width: 150px;
+    height: 40px;
+    border: 2px solid white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+h3{
+    width: 475px;
+font-weight: 400;
+font-size: 56px;
+line-height: 56px;
+letter-spacing: -0.78px;
+
+}
+.bg{
+    margin: 0 auto;
+    padding: 0 auto;
+    width: 1110;
+    display: flex;
+    justify-content: center;
+    width: 110px;
+}
+
+@media(max-width: 375px) { 
+    .wrapper{
+        display: flex;
+        flex-direction: column-reverse  ;
+        max-width: 100%;
+    }
+    .chaqmoq{
+        display: flex;
+        flex-direction: column-reverse  ;
+
+    }
+    .div-wrapper {
+        max-width: 100%;
+    }
+}
